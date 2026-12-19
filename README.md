@@ -17,6 +17,8 @@ Adicione aqui o link do projeto publicado:
 - CSS3
 - JavaScript
 - java
+- Docker
+- Spring boot
 - API REST
 - GitHub
   
