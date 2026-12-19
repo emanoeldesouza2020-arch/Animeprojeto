@@ -8,6 +8,7 @@ O projeto apresenta uma interface simples e responsiva para exibir informações
 
 Adicione aqui o link do projeto publicado:
 
+ https://emanoeldesouza2020-arch.github.io/Animeprojeto/
 
 
 ## Tecnologias utilizadas
