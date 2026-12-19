@@ -16,8 +16,10 @@ Adicione aqui o link do projeto publicado:
 - HTML5
 - CSS3
 - JavaScript
+- java
 - API REST
-- Git e GitHub
+- GitHub
+  
 
 ## Funcionalidades
 
@@ -37,11 +39,10 @@ Este projeto foi criado para praticar:
 - Manipulação do DOM com JavaScript
 - Requisições utilizando `fetch`
 - Integração com APIs
-- Versionamento usando Git e GitHub
+- Versionamento usando GitHub
 
 ## Como executar o projeto
+```bash 
+git clone https://github.com/emanoeldesouza2020-arch/Animeprojeto.git
 
-Clone o repositório:
-
-```bash
-git clone URL_DO_SEU_REPOSITORIO
+cd Animeprojeto
